@@ -1,0 +1,2 @@
+# SKILL_ppt_generate_review_loop
+文献汇报ppt自动生成评审SKILL。导入附件，根据附件生成汇报ppt并评审，根据评审条件修改ppt，设定为3次循环，直到循环结束或评审通过。
