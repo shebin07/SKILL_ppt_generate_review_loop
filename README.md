@@ -3,7 +3,7 @@
 
 
 # 安装步骤
-不同平台有不同的方式，以workbuddy为例
+不同平台有不同的方式，以workbuddy为例，将ppt_generate_review_loop文件夹压缩后导入即可
 ![alt text](./pic/install_skill.png)
 
 ## 桌面版（推荐）
